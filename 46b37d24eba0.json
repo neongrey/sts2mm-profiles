@@ -1,0 +1,72 @@
+{
+  "name": "minimalist multiplayer-friendly info display",
+  "game_version": null,
+  "created_by": "neongrey",
+  "mods": [
+    {
+      "name": "BetterSpire2 Lite",
+      "version": "v1.81.2",
+      "source": "github:AlecRichardson/BetterSpire2",
+      "hash": "50da98b7e4b26d6d6488ca6294150eb07b8cfbae2f94bfe764e643affeff97fd",
+      "files": [
+        "BetterSpire2Lite\\BetterSpire2Lite.dll",
+        "BetterSpire2Lite\\BetterSpire2Lite.json"
+      ],
+      "folder_name": "BetterSpire2Lite",
+      "mod_id": "BetterSpire2Lite",
+      "enabled": true,
+      "bundle_url": "https://github.com/neongrey/sts2mm-profiles/releases/download/bundles/BetterSpire2_Lite_v1.81.2_59d19004.zip",
+      "bundle_sha256": "59d19004c78af01f1fc2708d15ac9e1f43136f198b020e640d712d862eced2fd"
+    },
+    {
+      "name": "Monster Predictor Lite",
+      "version": "1.0.0",
+      "source": null,
+      "hash": "5d37eea9a9ca3ce942cd2367f74ce1c0525e12d049d346ca98ee4be54f76ff98",
+      "files": [
+        "MonsterPredictorLite\\MonsterPredictorLite.dll",
+        "MonsterPredictorLite\\MonsterPredictorLite.json"
+      ],
+      "folder_name": "MonsterPredictorLite",
+      "mod_id": "MonsterPredictorLite",
+      "enabled": true,
+      "bundle_url": "https://github.com/neongrey/sts2mm-profiles/releases/download/bundles/Monster_Predictor_Lite_v1.0.0_49f142ef.zip",
+      "bundle_sha256": "49f142ef73d30dc8c0a70ff04a3d70e0b554f8a4df4eb9c3f4cec4cbbb86eac1"
+    },
+    {
+      "name": "Unified Save Path",
+      "version": "1.0.0",
+      "source": "github:luojiesi/SLS2Mods",
+      "hash": "08b7cbb36c7b48820e44c060d2dc6b6c49edbb945c7cb1e8f7a44866f7c650cc",
+      "files": [
+        "UnifiedSavePath\\UnifiedSavePath.dll",
+        "UnifiedSavePath\\UnifiedSavePath.json",
+        "UnifiedSavePath\\UnifiedSavePath.pck"
+      ],
+      "folder_name": "UnifiedSavePath",
+      "mod_id": "UnifiedSavePath",
+      "enabled": true,
+      "bundle_url": "https://github.com/neongrey/sts2mm-profiles/releases/download/bundles/Unified_Save_Path_v1.0.0_f0a55a5e.zip",
+      "bundle_sha256": "f0a55a5eae5a41ce11d80636e872e1dafc50980b74183efa29ec3c1b9fd85ecc"
+    },
+    {
+      "name": "皮皮配置: ModConfig",
+      "version": "0.2.3",
+      "source": "github:xhyrzldf/ModConfig-STS2",
+      "hash": "8447e852546eb29bd058d9c49c1def0ef09f312d3e7073c7c7cb1586a5edbf8f",
+      "files": [
+        "ModConfig\\ModConfig.dll",
+        "ModConfig\\ModConfig.json",
+        "ModConfig\\ModConfig.pck"
+      ],
+      "folder_name": "ModConfig",
+      "mod_id": "ModConfig",
+      "enabled": true,
+      "bundle_url": "https://github.com/neongrey/sts2mm-profiles/releases/download/bundles/__ModConfig_v0.2.3_70e4f6e7.zip",
+      "bundle_sha256": "70e4f6e7b1eb1273088a2bcbf33862fe6e964ba6870b0907134411ac9ac43643"
+    }
+  ],
+  "created_at": "2026-05-23T21:29:43.655358800Z",
+  "updated_at": "2026-05-23T21:58:36.359809600Z",
+  "public": true
+}
